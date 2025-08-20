@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="oferta.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <h1>D'lili</h1>
+        </div>
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Acerca de Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="productos">
+        <h2> Consigue hasta el 40% de descuento, no te lo pierdas!!</h2>
+        <div class="grid-productos">
+            <div class="producto">
+                <img src="Imagenes/Cosmetic Products Photos - Download Free High-Quality Pictures _ Freepik.jpeg" alt="Facial rejuvenecedor">
+                <h3>Facial Rejuvenecedor</h3>
+                <p>Cuida tu piel con nuestro tratamiento especial.</p>
+                <button class="ver-mas" onclick="abrirModal('modal1')">Ver más</button>
+            </div>
+
+            <div class="producto">
+                <img src="Imagenes/Rutina de Limpieza.jpeg" alt="Rutina de limpieza">
+                <h3>Rutina de Limpieza</h3>
+                <p>Mantén tu piel limpia y saludable todos los días.</p>
+                <button class="ver-mas" onclick="abrirModal('modal2')">Ver más</button>
+            </div>
+
+            <div class="producto">
+                <img src="Imagenes/Mascarillas hidratantes_ cómo elegirlas según tu tipo de piel.jpeg" alt="Mascarilla hidratante">
+                <h3>Mascarilla Hidratante</h3>
+                <p>Hidrata y revitaliza tu piel en minutos.</p>
+                <button class="ver-mas" onclick="abrirModal('modal3')">Ver más</button>
+            </div>
+        </div>
+    </section>
+
+  
+    <div id="modal1" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarModal('modal1')">&times;</span>
+            <h2>Facial Rejuvenecedor</h2>
+            <p>Este facial ayuda a revitalizar tu piel, eliminar impurezas y dejar un brillo natural.</p>
+            <img src="Imagenes/he.png" alt="Resultado del facial">
+            <img src="Imagenes/halo.jpeg" alt="Tratamiento">
+        </div>
+    </div>
+
+    <div id="modal2" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarModal('modal2')">&times;</span>
+            <h2>Rutina de Limpieza</h2>
+            <p>Incluye limpieza diaria, exfoliación y protección para una piel saludable.</p>
+            <img src="rutina1-1.jpg" alt="Paso 1">
+            <img src="rutina1-2.jpg" alt="Paso 2">
+        </div>
+    </div>
+
+    <div id="modal3" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarModal('modal3')">&times;</span>
+            <h2>Mascarilla Hidratante</h2>
+            <p>Nutre profundamente la piel, dejándola suave y flexible.</p>
+            <img src="mascarilla1.jpg" alt="Mascarilla aplicada">
+            <img src="mascarilla2.jpg" alt="Resultados">
+        </div>
+    </div>
+
+    <script>
+        function abrirModal(id) {
+            document.getElementById(id).style.display = "block";
+        }
+
+        function cerrarModal(id) {
+            document.getElementById(id).style.display = "none";
+        }
+
+        window.onclick = function(event) {
+            const modales = document.querySelectorAll('.modal');
+            modales.forEach(modal => {
+                if (event.target == modal) {
+                    modal.style.display = "none";
+                }
+            });
+        }
+    </script>
+</body>
+</html>

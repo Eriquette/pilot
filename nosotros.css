@@ -1,0 +1,185 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+   background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header .logo h1 {
+    color: #d6336c;
+    font-size: 28px;
+}
+
+.menu a {
+    text-decoration: none;
+    margin-left: 25px;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.menu a:hover,
+.menu a.active {
+    color: #d6336c;
+}
+
+/* Contenedor general */
+.contenedor {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+
+/* Sección Nosotros: caja */
+.nosotros {
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+  
+}
+
+.contenedor-caja {
+    background-color: #ffffff;
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    max-width: 800px;
+    width: 100%;
+    text-align: center;
+}
+
+.contenedor-caja h1 {
+    color: #d6336c;
+    margin-bottom: 25px;
+}
+
+.contenedor-caja p {
+    color: #555;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* Sección Valores */
+.valores h2 {
+    text-align: center;
+    color: #d6336c;
+    margin-bottom: 40px;
+}
+
+.contenedor-valores {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.valor {
+    background-color: #fdf0f6;
+    padding: 25px;
+    border-radius: 12px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.valor:hover {
+    transform: translateY(-5px);
+}
+
+.valor h3 {
+    color: #d6336c;
+    margin-bottom: 10px;
+}
+
+.valor p {
+    color: #555;
+    font-size: 16px;
+}
+
+/* Sección Equipo */
+.equipo h2 {
+    text-align: center;
+    color: #d6336c;
+    margin-bottom: 40px;
+}
+
+.contenedor-equipo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.persona {
+    text-align: center;
+    width: 200px;
+}
+
+.persona img {
+    width: 100%;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    transition: transform 0.3s;
+}
+
+.persona img:hover {
+    transform: scale(1.05);
+}
+
+.persona h3 {
+    color: #d6336c;
+    margin-bottom: 5px;
+}
+
+.persona p {
+    color: #555;
+    font-size: 15px;
+}
+
+
+.footer {
+    background: #222;
+    text-align: center;
+    padding: 20px;
+  color: white;
+    font-size: 14px;
+    margin-top: 50px;
+}
+
+
+@media (max-width: 768px) {
+    .contenedor-valores, .contenedor-equipo {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .menu a {
+        margin: 10px 0;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+}
